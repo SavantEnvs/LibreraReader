@@ -1,0 +1,12 @@
+# Comic-book archives (.cbz) via the MuPDF JNI glue (Librera-patched mucbz.c)
+project: savantenvs/LibreraReader
+target: fuzz_cbz
+
+cmds:
+  - cmd: /mayhem/mayhem/bin/fuzz_cbz
+    libfuzzer: true
+    timeout: 10
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_cbz/testsuite

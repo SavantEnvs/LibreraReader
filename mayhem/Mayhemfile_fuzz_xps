@@ -1,0 +1,12 @@
+# XPS documents via the MuPDF JNI glue
+project: savantenvs/LibreraReader
+target: fuzz_xps
+
+cmds:
+  - cmd: /mayhem/mayhem/bin/fuzz_xps
+    libfuzzer: true
+    timeout: 10
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_xps/testsuite

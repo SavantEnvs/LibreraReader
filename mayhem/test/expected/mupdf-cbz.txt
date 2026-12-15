@@ -1,0 +1,16 @@
+Open start book.cbz 
+Open  end book.cbz 
+fz_always book.cbz 
+pages 2
+title 
+author 
+outline freed
+page 1 bounds 0.0 0.0 30.0 22.5
+page 1 annotations null 0
+  text ""
+  render white=4096 black=0 other=12288
+page 2 bounds 0.0 0.0 15.0 37.5
+page 2 annotations null 0
+  text ""
+  render white=9728 black=0 other=6656
+closed

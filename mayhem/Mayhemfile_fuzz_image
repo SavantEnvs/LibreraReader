@@ -1,0 +1,12 @@
+# Single-image books (png, jpg, webp, jp2, gif, ...; first byte picks the extension) via the MuPDF JNI glue (Librera-patched muimg.c, load-webp.c, openjpeg)
+project: savantenvs/LibreraReader
+target: fuzz_image
+
+cmds:
+  - cmd: /mayhem/mayhem/bin/fuzz_image
+    libfuzzer: true
+    timeout: 10
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_image/testsuite

@@ -1,0 +1,12 @@
+# SVG images opened as books via the MuPDF JNI glue
+project: savantenvs/LibreraReader
+target: fuzz_svg
+
+cmds:
+  - cmd: /mayhem/mayhem/bin/fuzz_svg
+    libfuzzer: true
+    timeout: 10
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_svg/testsuite

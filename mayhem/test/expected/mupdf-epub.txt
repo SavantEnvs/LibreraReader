@@ -1,0 +1,20 @@
+Open start book.epub 
+Open  end book.epub 
+fz_always book.epub 
+pages 2
+title Tiny EPUB
+author Epub Author
+outline First Chapter
+outline   Inner Part
+outline Second Chapter
+outline freed
+page 1 bounds 0.0 0.0 600.0 800.0
+page 1 annotations null 0
+  link page 1
+  text "First ChapterFirst ChapterEpub words here.Go to the second. "
+  render white=16219 black=0 other=165
+page 2 bounds 0.0 0.0 600.0 800.0
+page 2 annotations null 0
+  text "Second ChapterSecond ChapterThe end. "
+  render white=16275 black=0 other=109
+closed

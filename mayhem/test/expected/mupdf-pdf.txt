@@ -1,0 +1,22 @@
+Open start book.pdf 
+Open  end book.pdf 
+fz_always book.pdf 
+pages 2
+title Librera Test Book
+author Test Author
+outline Chapter One
+outline   Section 1.1
+outline Chapter Two
+outline freed
+page 1 bounds 0.0 0.0 612.0 792.0
+page 1 annotations 1
+  annotation type=0 rect=400.0,72.0,416.0,88.0 contents=A test note
+  link url https://example.com/librera
+  link page 1
+  text "Hello Librera page one "
+  render white=16242 black=0 other=142
+page 2 bounds 0.0 0.0 612.0 792.0
+page 2 annotations 0
+  text "Second page text "
+  render white=16287 black=0 other=97
+closed

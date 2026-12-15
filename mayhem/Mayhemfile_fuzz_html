@@ -1,0 +1,12 @@
+# HTML/XHTML books via the MuPDF JNI glue (MuPdfDocument/Outline/Page/Links)
+project: savantenvs/LibreraReader
+target: fuzz_html
+
+cmds:
+  - cmd: /mayhem/mayhem/bin/fuzz_html
+    libfuzzer: true
+    timeout: 10
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_html/testsuite

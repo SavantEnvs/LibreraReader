@@ -1,0 +1,75 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R /Outlines 9 0 R /PageMode /UseOutlines >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 4 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 7 0 R >> >> /Contents 5 0 R /Annots [13 0 R 14 0 R 15 0 R] >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 7 0 R >> >> /Contents 6 0 R >>
+endobj
+5 0 obj
+<< /Length 53 >>
+stream
+BT /F1 24 Tf 72 720 Td (Hello Librera page one) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Length 47 >>
+stream
+BT /F1 24 Tf 72 720 Td (Second page text) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+8 0 obj
+<< /Title (Librera Test Book) /Author (Test Author) >>
+endobj
+9 0 obj
+<< /Type /Outlines /First 10 0 R /Last 12 0 R /Count 3 >>
+endobj
+10 0 obj
+<< /Title (Chapter One) /Parent 9 0 R /Next 12 0 R /First 11 0 R /Last 11 0 R /Count 1 /Dest [3 0 R /XYZ 0 792 0] >>
+endobj
+11 0 obj
+<< /Title (Section 1.1) /Parent 10 0 R /Dest [3 0 R /XYZ 0 700 0] >>
+endobj
+12 0 obj
+<< /Title (Chapter Two) /Parent 9 0 R /Prev 10 0 R /Dest [4 0 R /XYZ 0 792 0] >>
+endobj
+13 0 obj
+<< /Type /Annot /Subtype /Text /Rect [400 700 420 720] /Contents (A test note) /Open false >>
+endobj
+14 0 obj
+<< /Type /Annot /Subtype /Link /Rect [72 600 272 620] /Border [0 0 0] /A << /S /URI /URI (https://example.com/librera) >> >>
+endobj
+15 0 obj
+<< /Type /Annot /Subtype /Link /Rect [72 500 272 520] /Border [0 0 0] /Dest [4 0 R /XYZ 0 792 0] >>
+endobj
+xref
+0 16
+0000000000 65535 f 
+0000000009 00000 n 
+0000000097 00000 n 
+0000000160 00000 n 
+0000000317 00000 n 
+0000000443 00000 n 
+0000000546 00000 n 
+0000000643 00000 n 
+0000000713 00000 n 
+0000000783 00000 n 
+0000000856 00000 n 
+0000000989 00000 n 
+0000001074 00000 n 
+0000001171 00000 n 
+0000001281 00000 n 
+0000001422 00000 n 
+trailer
+<< /Size 16 /Root 1 0 R /Info 8 0 R >>
+startxref
+1538
+%%EOF

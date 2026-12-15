@@ -1,0 +1,12 @@
+# FB2 books via the MuPDF JNI glue (MuPdfDocument/Outline/Page/Links)
+project: savantenvs/LibreraReader
+target: fuzz_fb2
+
+cmds:
+  - cmd: /mayhem/mayhem/bin/fuzz_fb2
+    libfuzzer: true
+    timeout: 10
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_fb2/testsuite

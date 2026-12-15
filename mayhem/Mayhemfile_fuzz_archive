@@ -1,0 +1,12 @@
+# comic archives (zip/rar/rar5) via NativeArchive
+project: savantenvs/LibreraReader
+target: fuzz_archive
+
+cmds:
+  - cmd: /mayhem/mayhem/bin/fuzz_archive
+    libfuzzer: true
+    timeout: 10
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_archive/testsuite
